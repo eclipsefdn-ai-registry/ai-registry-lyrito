@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-24",
+  "skillId": "io.github.obsidianmd/obsidian-markdown",
+  "source": {
+    "path": "plugins/obsidian/skills/obsidian-markdown",
+    "ref": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "url": "https://github.com/obsidianmd/obsidian-skills.git"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-24",
+  "skillId": "io.github.anthropics/brand-guidelines",
+  "source": {
+    "path": "skills/brand-guidelines",
+    "ref": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "url": "https://github.com/anthropics/skills.git"
+  }
+}
