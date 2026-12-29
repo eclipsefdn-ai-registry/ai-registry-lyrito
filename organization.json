@@ -1,7 +1,7 @@
 {
   "id": "lyrito",
   "name": "Lyrito Registry",
-  "description": "Lyrito Registry publishes version-specific static security reviews of AI agent skills, plugins and MCP server configurations.",
+  "description": "Lyrito Registry reviews AI agent skills, plugins and MCP configurations. Each approval covers a specific source revision and its reviewed files. For MCP, the review covers configuration only.",
   "website": "https://github.com/SerialNumber9/Lyrito-Registry",
-  "color": "#131419"
+  "color": "#42631C"
 }
